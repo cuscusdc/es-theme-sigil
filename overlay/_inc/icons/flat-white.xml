@@ -1,0 +1,24 @@
+<theme>
+   <formatVersion>7</formatVersion>
+   <!-- Icon style "flat-white": the system icons, the menu icons and the horizontal line and the text colour come from _inc/icons/flat-white/. Paths are complete
+        because FCAMOD does not resolve a variable inside another variable. -->
+   <variables>
+      <systemCarouselImagePath>./_inc/icons/flat-white/controller</systemCarouselImagePath>
+      <systemContentImagePath>./_inc/icons/flat-white/physical-media</systemContentImagePath>
+      <iconMenuPath>./_inc/icons/flat-white/menu</iconMenuPath>
+      <lineImage>./_inc/sigil/line.png</lineImage>
+      <lineColor>d4d6d9</lineColor>
+      <iconButtonsPath>./_inc/icons/flat-white/buttons</iconButtonsPath>
+      <iconGamelistPath>./_inc/icons/flat-white/gamelist</iconGamelistPath>
+      <iconPlaceholderPath>./_inc/icons/flat-white/placeholders</iconPlaceholderPath>
+      <maskColor>000000a6</maskColor>
+      <systemTint>e5e5e5ff</systemTint>
+      <textColor>eaeaec</textColor>
+      <textColorCC>eaeaeccc</textColorCC>
+      <textColor88>eaeaea99</textColor88>
+      <textColor77>eaeaea88</textColor77>
+      <textGlowColor>00000099</textGlowColor>
+      <textGlowSize>1</textGlowSize>
+      <textGlowOffset>0 0</textGlowOffset>
+   </variables>
+</theme>

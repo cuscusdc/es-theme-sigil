@@ -1,0 +1,19 @@
+<theme>
+   <formatVersion>7</formatVersion>
+   <variables>
+      <!-- Menu System -->
+      <menuBackgroundColor>101114f8</menuBackgroundColor>
+      <menuTextColor>d5d6dadd</menuTextColor>
+      <menuTextSelectedColor>f0f0f2</menuTextSelectedColor>
+      <menuSeparatorColor>9a9da333</menuSeparatorColor>
+      <!-- Help -->
+      <helpTextColor>c0c3c9ae</helpTextColor>
+      <helpIconColor>c0c3c9ae</helpIconColor>
+      <!-- Overlays (Dark) -->
+      <systemBackgroundTint>CCCCCCFF</systemBackgroundTint>
+      <backgroundOverlayColor>0000008C</backgroundOverlayColor>
+      <!-- Menu Text Input -->
+      <menuTextInputImage>./_inc/images/menu-textinput-dark.png</menuTextInputImage>
+      <menuTextInputImageActive>./_inc/images/menu-textinput-dark-active.png</menuTextInputImageActive>
+   </variables>
+</theme>
