@@ -1,5 +1,13 @@
 # Changelog
 
+## 5.2 — 2026-12-21
+
+- Restored the original base console silhouettes; retired the previous newly drawn hardware set
+- Soft and matte monochrome finishes, generated locally and non-destructively
+- Original icon option and toolbox preserved
+- Installer now recolors the user-provided base PNGs using ImageMagick 7
+
+
 ## 5.1 — 2026-12-21
 
 - Modern original 512×512 hardware icon family, with color and monochrome styles

@@ -22,11 +22,15 @@ These are rendered artwork previews, **not screenshots from a console**.
 | **Eclipse** | **Seraph** | **Blade** |
 | <img src="docs/preview-eclipse.png" width="250"> | <img src="docs/preview-seraph.png" width="250"> | <img src="docs/preview-blade.png" width="250"> |
 
-## Modern hardware icons
+## Soft monochrome icons
 
-<p align="center"><img src="docs/hardware.png" alt="Original modern hardware illustrations for sixteen gaming platforms" width="100%"></p>
+SIGIL 5.2 restores the original base-theme drawings instead of replacing them with new illustrations. Two neutral finishes are generated locally from the user's own assets:
 
-The 5.1 update adds an original, flat vector icon system: recognizable hardware silhouettes in the carousel, companion controller or media artwork, and a monochrome alternative. The 512×512 transparent asset set covers **198 platform identifiers** (including regional and hardware-family aliases). Unsupported systems retain the icons from the local base theme. Tools keeps its original toolbox.
+- **Soft Mono** — softened rounded PSP-style silhouettes, neutral grayscale and understated shadows.
+- **Matte Mono** — clean pearl-gray flat silhouettes with no extra shine.
+- **Original** — unmodified original icons.
+
+The installer preserves the toolbox and does not redistribute the base icon binaries. ImageMagick 7 is required on the PC during installation.
 
 ## Configuration
 
@@ -39,7 +43,7 @@ Settings are provided as native EmulationStation theme subsets.
 | Intensity | Intense, balanced, subtle, off |
 | Palette | Silver, Blood, Violet, Ice, Gold, Emerald, Rose, Amber, Electric, Acid, Pearl, Crimson, Mint |
 | Menu frame | Ornate, balanced, minimal, or any of the six collection frames |
-| Console icons | Modern, Modern Mono, Original |
+| Console icons | Soft Mono, Matte Mono, Original |
 | System layout | Centered, classic XMB, vertical |
 | Menu text size | Compact, normal, large |
 | Wallpaper brightness | Original, balanced, dark |
@@ -51,7 +55,7 @@ Settings are provided as native EmulationStation theme subsets.
 
 This repository distributes **the SIGIL overlay**, not the original third-party font, wallpapers, video, audio, or console/media icon binaries. You need a local copy of the compatible **es-theme-xmb-fcamod** base.
 
-On a Linux PC:
+On a Linux PC with ImageMagick 7 installed:
 
 ```sh
 git clone https://github.com/cuscusdc/es-theme-sigil.git

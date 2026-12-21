@@ -18,19 +18,7 @@ for type in controller physical-media; do
     cp -- "$base/_inc/icons/psp-style/$type/tools.png" "$stage/_inc/icons/flat-white/$type/tools.png"
   fi
 done
-# Populate unsupported systems from the user's original base, without overwriting original SIGIL artwork.
-for variant in modern modern-mono; do
-  for type in controller physical-media; do
-    mkdir -p "$stage/_inc/icons/$variant/$type"
-    for img in "$stage/_inc/icons/flat-white/$type/"*.png; do
-      [[ -f "$img" ]] || continue
-      name="$(basename "$img")"
-      if [[ ! -e "$stage/_inc/icons/$variant/$type/$name" ]]; then
-        cp -- "$img" "$stage/_inc/icons/$variant/$type/$name"
-      fi
-    done
-  done
-done
+"$here/scripts/generate-icons.sh" "$stage"
 mv -- "$stage" "$output"
 trap - EXIT
 printf "SIGIL installed: %s\n" "$output"
