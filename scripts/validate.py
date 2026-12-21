@@ -15,4 +15,10 @@ for collection in patterns.iterdir():
                     data=f.read(24)
                 assert data[:8]==b'\x89PNG\r\n\x1a\n',p
                 assert struct.unpack('>II',data[16:24])==(size,size),p
-print('All XML and 96 raster assets passed.')
+icons=list((r/'_inc/icons').rglob('*.png'))
+for p in icons:
+    with p.open('rb') as f:
+        data=f.read(24)
+    assert struct.unpack('>II',data[16:24])==(512,512),p
+assert len(icons)==792,len(icons)
+print('All XML, 96 ornament rasters, and 792 hardware icon rasters passed.')

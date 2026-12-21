@@ -22,6 +22,12 @@ These are rendered artwork previews, **not screenshots from a console**.
 | **Eclipse** | **Seraph** | **Blade** |
 | <img src="docs/preview-eclipse.png" width="250"> | <img src="docs/preview-seraph.png" width="250"> | <img src="docs/preview-blade.png" width="250"> |
 
+## Modern hardware icons
+
+<p align="center"><img src="docs/hardware.png" alt="Original modern hardware illustrations for sixteen gaming platforms" width="100%"></p>
+
+The 5.1 update adds an original, flat vector icon system: recognizable hardware silhouettes in the carousel, companion controller or media artwork, and a monochrome alternative. The 512×512 transparent asset set covers **198 platform identifiers** (including regional and hardware-family aliases). Unsupported systems retain the icons from the local base theme. Tools keeps its original toolbox.
+
 ## Configuration
 
 Settings are provided as native EmulationStation theme subsets.
@@ -33,6 +39,7 @@ Settings are provided as native EmulationStation theme subsets.
 | Intensity | Intense, balanced, subtle, off |
 | Palette | Silver, Blood, Violet, Ice, Gold, Emerald, Rose, Amber, Electric, Acid, Pearl, Crimson, Mint |
 | Menu frame | Ornate, balanced, minimal, or any of the six collection frames |
+| Console icons | Modern, Modern Mono, Original |
 | System layout | Centered, classic XMB, vertical |
 | Menu text size | Compact, normal, large |
 | Wallpaper brightness | Original, balanced, dark |

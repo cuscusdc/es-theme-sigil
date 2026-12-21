@@ -1,5 +1,13 @@
 # Changelog
 
+## 5.1 — 2026-12-21
+
+- Modern original 512×512 hardware icon family, with color and monochrome styles
+- Covers 198 platform identifiers, including aliases; existing toolbar/toolbox preserved
+- Original icon set remains selectable; unillustrated systems fall back to user-provided base assets
+- Hardware gallery and safe local fallback seeding in installer
+
+
 ## 5.0 — 2026-12-21
 
 - Six selectable original cybertribal ornament collections

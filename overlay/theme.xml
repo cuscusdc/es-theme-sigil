@@ -798,7 +798,9 @@
    </subset>
    <!-- Icon style: PSP (default), flat white, flat black. Each include sets the paths of the system icons, the menu icons and the horizontal line. -->
    <subset name="icon-style" displayName="${iconStyleLabel}">
-      <include name="flat-white" displayName="Chrome">./_inc/icons/flat-white.xml</include>
+      <include name="flat-white" displayName="Modern">./_inc/icons/modern.xml</include>
+      <include name="modern-mono" displayName="Modern Mono">./_inc/icons/modern-mono.xml</include>
+      <include name="classic" displayName="Original">./_inc/icons/flat-white.xml</include>
    </subset>
    <!-- ^ it sits BEFORE the background-video subset on purpose: video-enabled.xml reads ${systemTint} when it is parsed, so the icon style must already have set it
         (otherwise the video keeps the dark default tint while the still image gets the style's: the picture darkens when the video starts). -->
